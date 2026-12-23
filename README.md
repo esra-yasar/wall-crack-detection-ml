@@ -17,6 +17,10 @@ Bilecik Şeyh Edebali University, Department of Computer Engineering.
   - Decision Tree with Gini index (CART)
   - Multilayer Perceptron with sigmoid activation (MLP)
 
+## Documentation
+
+- [Data collection guidelines](docs/data_collection.md)
+
 ## Project status
 
 Work in progress. Dataset, code, results and the report will be added step by step.
